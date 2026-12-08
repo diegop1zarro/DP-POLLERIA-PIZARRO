@@ -18,7 +18,7 @@ import {
   verifyAdminCredentials
 } from "./middleware/authAdmin.ts";
 const app = express();
-const port = Number(process.env.PORT ?? 3001);
+const port = Number(process.env.PORT || 3001);
 const frontendOrigin = process.env.FRONTEND_ORIGIN ?? "http://localhost:5173";
 
 app.use((request, response, next) => {
